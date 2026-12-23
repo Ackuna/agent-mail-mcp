@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ackuna/agent-mail",
+  "title": "Ackuna Agent Mail",
+  "description": "Email inboxes for AI agents: create inboxes, read conversations and send replies.",
+  "websiteUrl": "https://ackuna.com/agent-mail/",
+  "repository": {
+    "url": "https://github.com/ackuna/agent-mail-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentmail.ackuna.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Agent Mail API key as \"Bearer ak_...\". Get one at https://agentmail.ackuna.com/docs/signup",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@ackuna/agent-mail-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ACKUNA_API_KEY",
+          "description": "Your Agent Mail API key (ak_...). Get one at https://agentmail.ackuna.com/docs/signup",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

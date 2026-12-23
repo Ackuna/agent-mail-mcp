@@ -1,0 +1,44 @@
+{
+  "name": "@ackuna/agent-mail-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Ackuna Agent Mail: email inboxes for AI agents. Runs over stdio and forwards to the hosted server.",
+  "mcpName": "com.ackuna/agent-mail",
+  "type": "module",
+  "bin": {
+    "agent-mail-mcp": "bin/agent-mail-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2"
+  },
+  "devDependencies": {
+    "zod": "4.6.7"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "email",
+    "inbox",
+    "ai-agents",
+    "agent-mail"
+  ],
+  "homepage": "https://ackuna.com/agent-mail/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ackuna/agent-mail-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ackuna/agent-mail-mcp/issues"
+  },
+  "license": "MIT"
+}
